@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CR-25.5.1 – the GitHub build's downloaded update lives in the app's private
+     files/updates folder; the FileProvider of the GitHub build shares it only
+     with Android's installer. (Unused in the Play build.) -->
+<paths>
+    <files-path name="updates" path="updates/" />
+</paths>

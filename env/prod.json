@@ -1,0 +1,9 @@
+{
+  "ENV_NAME": "prod",
+  "SUPABASE_URL": "https://djmvjuhdsvcuasjiymdy.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_-rurFTBkI0eEiVvcAt3Ovg_j3kQ2fZi",
+  "FCM_TOPIC_PREFIX": "",
+  "PRIVACY_URL": "https://redwan-hossain-hridoy.github.io/diu-pulse-legal/privacy-policy.html",
+  "TERMS_URL": "https://redwan-hossain-hridoy.github.io/diu-pulse-legal/terms-and-conditions.html",
+  "SUPPORT_EMAIL": "hossain78.cse@gmail.com"
+}

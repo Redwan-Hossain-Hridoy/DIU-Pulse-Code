@@ -1,0 +1,7 @@
+{
+  "ENV_NAME": "demo",
+  "SUPABASE_URL": "",
+  "SUPABASE_PUBLISHABLE_KEY": "",
+  "FCM_TOPIC_PREFIX": "demo_",
+  "SUPPORT_EMAIL": "hossain78.cse@gmail.com"
+}
