@@ -1,0 +1,28 @@
+# Supabase CLI configuration for DIU Pulse.
+# The hosted projects (diu-pulse-dev / diu-pulse-prod) are configured in the
+# dashboard; this file mainly tells `supabase functions deploy` how to deploy.
+project_id = "diu_pulse"
+
+[api]
+schemas = ["public"]
+
+[db]
+major_version = 17
+
+# Every function checks the caller itself (spec 12 "Rules for every function"),
+# so the gateway JWT check is switched off. This is required because scheduled
+# jobs authenticate with a shared secret rather than a user token.
+[functions.admin-accounts]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.notify]
+verify_jwt = false
+
+[functions.reminders]
+verify_jwt = false
+
+[functions.cleanup]
+verify_jwt = false

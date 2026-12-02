@@ -1,0 +1,158 @@
+-- ════════════════════════════════════════════════════════════════════════
+-- DIU Pulse · Migration 3 · Reference data (v2.0 B10, Build Request Form B2)
+-- 33 departments · 54 clubs + 11 institutes · 20 categories · email rules
+-- Safe to run again: existing rows are left unchanged.
+-- ════════════════════════════════════════════════════════════════════════
+
+insert into public.allowed_email_domains (domain) values
+  ('diu.edu.bd'), ('s.diu.edu.bd'), ('daffodilvarsity.edu.bd'), ('hrdi.ac')
+on conflict do nothing;
+
+-- The Original Super Admin keeps a durable personal email (R2.1, B2.2).
+insert into public.email_exceptions (email, note) values
+  ('mdredwan717@gmail.com', 'Original Super Admin (system owner)')
+on conflict do nothing;
+
+insert into public.app_config (key, value) values
+  ('terms_version',        '"1.0"'),
+  ('privacy_version',      '"1.0"'),
+  ('min_app_version',      '"1.0.0"'),
+  ('latest_app_version',   '"1.0.0"'),
+  ('play_store_url',       '"https://play.google.com/store/apps/details?id=com.redwanhridoy.diupulse"'),
+  ('support_email',        '"hossain78.cse@gmail.com"'),
+  ('min_lead_minutes',     '60'),
+  ('max_lead_days',        '14'),
+  ('max_duration_days',    '7'),
+  ('delete_after_hours',   '24'),
+  ('max_photos',           '3'),
+  ('max_photo_mb',         '5'),
+  ('draft_idle_days',      '30'),
+  ('activity_log_days',    '180')
+on conflict (key) do nothing;
+
+insert into public.departments (name, sort_order) values
+  ('Accounting', 1),
+  ('Agricultural Science', 2),
+  ('Architecture', 3),
+  ('Business Administration', 4),
+  ('Civil Engineering', 5),
+  ('Computer Science & Engineering', 6),
+  ('Computing & Information System (CIS)', 7),
+  ('Development Studies', 8),
+  ('Electrical & Electronic Engineering', 9),
+  ('English', 10),
+  ('Environmental Science and Disaster Management', 11),
+  ('Finance and Banking', 12),
+  ('Fisheries', 13),
+  ('Genetic Engineering and Biotechnology', 14),
+  ('ICT Education', 15),
+  ('Innovation & Entrepreneurship', 16),
+  ('Information and Communication Engineering (ICE)', 17),
+  ('Information Science and Library Management', 18),
+  ('Information Technology & Management (ITM)', 19),
+  ('Journalism, Media and Communication', 20),
+  ('Law', 21),
+  ('Management', 22),
+  ('Marketing', 23),
+  ('Multimedia & Creative Technology (MCT)', 24),
+  ('Nutrition & Food Engineering', 25),
+  ('Pharmacy', 26),
+  ('Physical Education and Sports Science', 27),
+  ('Public Health', 28),
+  ('Real Estate', 29),
+  ('Robotics and Mechatronics Engineering', 30),
+  ('Software Engineering', 31),
+  ('Textile Engineering', 32),
+  ('Tourism & Hospitality Management', 33)
+on conflict do nothing;
+
+insert into public.organizers (name, type) values
+  ('Agricultural Science Club', 'club'),
+  ('AI Club', 'club'),
+  ('AI Research And Innovation Society', 'club'),
+  ('Air Rover Scout', 'club'),
+  ('All Stars Daffodil', 'club'),
+  ('Band Society', 'club'),
+  ('Blood Donors Club', 'club'),
+  ('BNCC', 'club'),
+  ('Business and Education Club', 'club'),
+  ('Change Together Club', 'club'),
+  ('Chess Club of DIU', 'club'),
+  ('CIS Club', 'club'),
+  ('Civil Engineering Club', 'club'),
+  ('Communication Club', 'club'),
+  ('Computer and Programming Club', 'club'),
+  ('Creative Park', 'club'),
+  ('Cultural Club', 'club'),
+  ('Cyber Security Club', 'club'),
+  ('Data Science Club', 'club'),
+  ('Debating Club', 'club'),
+  ('E-Business Club', 'club'),
+  ('EEE Club', 'club'),
+  ('English Literary Club', 'club'),
+  ('Entrepreneurs'' Club', 'club'),
+  ('Film Society', 'club'),
+  ('Finance Club', 'club'),
+  ('Girl''s Computer Programming Club', 'club'),
+  ('HR Club', 'club'),
+  ('Information & Communication Engineering Club', 'club'),
+  ('Investment Club', 'club'),
+  ('ITM Club', 'club'),
+  ('Karate-Do Club', 'club'),
+  ('Marketing Club', 'club'),
+  ('Mathematical Society', 'club'),
+  ('Model United Nations Association', 'club'),
+  ('Moot Court Society', 'club'),
+  ('NFE Club', 'club'),
+  ('Pharmacia Club', 'club'),
+  ('Photographic Society', 'club'),
+  ('Prothom Alo Bondhushava', 'club'),
+  ('Public Health Club', 'club'),
+  ('Readers'' Club', 'club'),
+  ('Real Estate Club', 'club'),
+  ('Research Society', 'club'),
+  ('Robotics Club', 'club'),
+  ('Rotaract Club of DIU', 'club'),
+  ('Running Community', 'club'),
+  ('SkillUp Club', 'club'),
+  ('Social Business Students'' Forum', 'club'),
+  ('Software Engineering Club', 'club'),
+  ('Study Abroad Forum', 'club'),
+  ('Textile Club', 'club'),
+  ('Voluntary Service Club', 'club'),
+  ('Youth Engagement and Support - YES Club', 'club'),
+  ('Career Development Center', 'institute'),
+  ('Dr. Yunus Social Business Centre', 'institute'),
+  ('Human Resource Development Institute', 'institute'),
+  ('Industrial Innovation Centre', 'institute'),
+  ('Institute of Languages and Culture', 'institute'),
+  ('Institute of Social Sciences', 'institute'),
+  ('Islamic Center', 'institute'),
+  ('Medical Center', 'institute'),
+  ('Proctor Office', 'institute'),
+  ('Registrar Office', 'institute'),
+  ('Students'' Affairs', 'institute')
+on conflict do nothing;
+
+insert into public.categories (name, sort_order, is_system) values
+  ('Arts & Exhibition', 1, false),
+  ('Business & Entrepreneurship', 2, false),
+  ('Career', 3, false),
+  ('Competition', 4, false),
+  ('Cultural', 5, false),
+  ('District Get-Together', 6, false),
+  ('Fair & Showcase', 7, false),
+  ('Festivals & Celebrations', 8, false),
+  ('Health & Wellness', 9, false),
+  ('Music & Performance', 10, false),
+  ('Recruitment & Orientation', 11, false),
+  ('Research & Academic', 12, false),
+  ('Seminar', 13, false),
+  ('Sports', 14, false),
+  ('Tech', 15, false),
+  ('Training & Bootcamp', 16, false),
+  ('Volunteering & Social Work', 17, false),
+  ('Webinar', 18, false),
+  ('Workshop', 19, false),
+  ('Others', 999, true)
+on conflict do nothing;

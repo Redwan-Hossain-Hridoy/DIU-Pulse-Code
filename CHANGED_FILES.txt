@@ -1,0 +1,122 @@
+DIU Pulse 1.1 — new design (UI & Visual Design Guide v2) — final zip, 24 Nov 2026
+
+Copy the contents of the diu_pulse_1_1 folder in this zip over your own diu_pulse_1_1 folder
+("Replace the files in the destination"). Your .git, android/key.properties,
+android/local.properties and env/*.json are not in this zip and stay as they are.
+Steps: docs/UPDATE_1_1_DESIGN.md (section "Your steps").
+
+REMOVED FILES (0) — delete these from your folder:
+  (none)
+
+NEW FILES (14):
+  CHANGED_FILES.txt (this list; you may delete it after copying)
+  assets/fonts/OFL.txt
+  assets/fonts/PlusJakartaSans_400Regular.ttf
+  assets/fonts/PlusJakartaSans_400Regular_Italic.ttf
+  assets/fonts/PlusJakartaSans_500Medium.ttf
+  assets/fonts/PlusJakartaSans_600SemiBold.ttf
+  assets/fonts/PlusJakartaSans_700Bold.ttf
+  assets/fonts/PlusJakartaSans_700Bold_Italic.ttf
+  assets/fonts/PlusJakartaSans_800ExtraBold.ttf
+  docs/UPDATE_1_1_DESIGN.md
+  lib/core/widgets/ds.dart
+  lib/core/widgets/gradient_tab_bar.dart
+  lib/core/widgets/greeting_header.dart
+  tool/screens/capture_test.dart
+
+CHANGED FILES (95):
+  .gitignore
+  BUILD_PROGRESS.md
+  README.md
+  docs/STAGE_13_DEVICE_TEST_PLAN.md
+  docs/UPDATE_1_1_PHASE_1.md
+  lib/core/rich/rich_description_view.dart
+  lib/core/theme/app_theme.dart
+  lib/core/utils/formatters.dart
+  lib/core/utils/video_platforms.dart
+  lib/core/widgets/action_option.dart
+  lib/core/widgets/common.dart
+  lib/core/widgets/friendly_error.dart
+  lib/core/widgets/gradient_scaffold.dart
+  lib/core/widgets/pill_tabs.dart
+  lib/core/widgets/profile_avatar.dart
+  lib/core/widgets/pulse_loader.dart
+  lib/core/widgets/search_picker.dart
+  lib/core/widgets/skeletons.dart
+  lib/data/models/notification.dart
+  lib/data/models/organizer_page.dart
+  lib/features/auth/change_password_screen.dart
+  lib/features/auth/complete_profile_screen.dart
+  lib/features/auth/forgot_password_screen.dart
+  lib/features/auth/otp_screen.dart
+  lib/features/auth/register_email_screen.dart
+  lib/features/auth/sign_in_screen.dart
+  lib/features/auth/terms_update_screen.dart
+  lib/features/calendar/calendar_screen.dart
+  lib/features/common/pickers.dart
+  lib/features/dev/developer_tools.dart
+  lib/features/events/event_actions.dart
+  lib/features/events/event_details_screen.dart
+  lib/features/events/event_form_checks.dart
+  lib/features/events/event_form_screen.dart
+  lib/features/events/event_preview_screen.dart
+  lib/features/events/photo_viewer.dart
+  lib/features/events/video/video_card.dart
+  lib/features/events/video/video_playback.dart
+  lib/features/events/widgets/date_time_field.dart
+  lib/features/events/widgets/description_editor.dart
+  lib/features/events/widgets/event_schedule.dart
+  lib/features/events/widgets/event_widgets.dart
+  lib/features/events/widgets/interest_button.dart
+  lib/features/events/widgets/photo_picker_field.dart
+  lib/features/feed/feed_screen.dart
+  lib/features/feedback/feedback_widgets.dart
+  lib/features/insights/insights_screen.dart
+  lib/features/legal/legal_screen.dart
+  lib/features/my_club/club_reports_screen.dart
+  lib/features/my_club/my_club_screen.dart
+  lib/features/my_events/my_events_screen.dart
+  lib/features/notifications/alerts_screen.dart
+  lib/features/notifications/frequency_cards.dart
+  lib/features/notifications/notification_settings_screen.dart
+  lib/features/notifications/notifications_binder.dart
+  lib/features/organizers/logo_crop_screen.dart
+  lib/features/organizers/organizer_page_screen.dart
+  lib/features/organizers/organizer_profile_screen.dart
+  lib/features/portal/portal_screen.dart
+  lib/features/settings/about_screen.dart
+  lib/features/settings/delete_account_screen.dart
+  lib/features/settings/help_support_screen.dart
+  lib/features/settings/settings_extensions.dart
+  lib/features/settings/settings_screen.dart
+  lib/features/shell/role_shell.dart
+  lib/features/shell/shells.dart
+  lib/features/splash/update_required_screen.dart
+  lib/features/staff/super_admin_contacts_screen.dart
+  lib/features/super_admin/activity_log_screen.dart
+  lib/features/super_admin/app_settings_screen.dart
+  lib/features/super_admin/organizer_detail_screen.dart
+  lib/features/super_admin/organizers_screen.dart
+  lib/features/super_admin/overview_parts.dart
+  lib/features/super_admin/overview_screen.dart
+  lib/features/super_admin/reports_screen.dart
+  lib/features/super_admin/staff_detail_screen.dart
+  lib/features/super_admin/staff_form_screen.dart
+  lib/features/super_admin/super_admins_screen.dart
+  lib/features/system_check/system_check_screen.dart
+  lib/features/tour/app_tour.dart
+  lib/features/tour/whats_new.dart
+  lib/features/update/app_update_flow.dart
+  lib/state/events_state.dart
+  pubspec.lock
+  pubspec.yaml
+  test/auth_flow_test.dart
+  test/helpers.dart
+  test/phase1_flow_test.dart
+  test/phase1_large_text_test.dart
+  test/phase1_rules_test.dart
+  test/phase2_flow_test.dart
+  test/phase2_large_text_test.dart
+  test/phase2_rules_test.dart
+  test/phase3_flow_test.dart
+  test/super_admin_flow_test.dart
